@@ -1,0 +1,31 @@
+name: Refresh mission control
+on:
+  schedule:
+    - cron: '23 8 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Refresh public profile artwork
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh_profile.py
+      - name: Commit changed artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets data/profile.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh mission control telemetry"
+            git push
+          fi

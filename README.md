@@ -41,7 +41,7 @@ I build software, follow interesting problems, and learn by making things. Explo
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg">
-  <img alt="681 contributions in the rolling GitHub calendar. Each radial spoke represents one day; longer spokes mean more activity." src="assets/contributions-dark.svg" width="1200">
+  <img alt="1972 contributions in the rolling GitHub calendar. Each radial spoke represents one day; longer spokes mean more activity." src="assets/contributions-dark.svg" width="1200">
 </picture>
 
 The sculpture grows from my GitHub contribution calendar. Every spoke is a day; its length follows the contribution count. Regenerated daily from aggregate profile data.

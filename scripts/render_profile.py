@@ -10,7 +10,6 @@ DATA=json.loads((ROOT/'data/profile.json').read_text())
 U=DATA['data']['user']; CAL=U['contributionsCollection']['contributionCalendar']
 DAYS=[d for w in CAL['weeks'] for d in w['contributionDays']]
 REPOS={r['name']:r for r in U['repositories']['nodes']}
-LAB='https://onur-mission-control.onurgul.chatgpt.site'
 def t(x,y,s,size=14,fill='var(--muted)',extra=''):
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" {extra}>{html.escape(str(s))}</text>'
 def svg(body,h,theme,title):
@@ -26,22 +25,38 @@ def orbit(cx,cy,r,seed=0):
     return s
 
 def hero(theme):
-    s='<circle cx="928" cy="265" r="300" fill="url(#halo)"/>'
-    s+=t(48,46,'ONUR / MISSION CONTROL',14,'var(--accent)','class="mono"')
-    s+=t(1152,46,'INDEPENDENT EXPLORATION',12,extra='text-anchor="end" class="mono"')
-    s+='<path d="M48 68H1152" stroke="var(--line)"/>'
-    s+=t(44,211,'ONUR',144,'var(--fg)','font-weight="900" letter-spacing="-9"')
-    s+=t(48,285,'GUL.',84,'var(--fg)','font-weight="900" letter-spacing="-4"')
-    s+=t(52,338,'i code occasionally.',25,'var(--muted)')
-    s+=t(52,384,'SOFTWARE / EXPERIMENTS / THINGS THAT SHIP',12,'var(--accent)','class="mono"')
-    s+=orbit(920,253,153)+orbit(920,253,112)
-    s+='<g class="spin"><ellipse cx="920" cy="253" rx="190" ry="66" transform="rotate(-32 920 253)" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="1081" cy="153" r="7" fill="var(--accent)"/></g>'
-    s+='<circle cx="920" cy="253" r="73" fill="var(--bg)" stroke="var(--accent)"/><path d="M885 277L907 228L925 270L947 228L965 277" fill="none" stroke="var(--fg)" stroke-width="3"/><path d="M920 83V100M920 406V423M750 253H767M1073 253H1090" stroke="var(--accent)"/>'
-    s+=t(920,446,'BUILD. BREAK. FIGURE IT OUT.',11,'var(--muted)','text-anchor="middle" class="mono"')
-    s+='<path d="M48 470H1152" stroke="var(--line)"/>'
-    s+=t(48,503,'REAL PROJECTS. OPEN SOURCE. PERMANENT CURIOSITY.',12,extra='class="mono"')
-    s+=t(1152,503,'ENTER THE LAB BELOW',12,'var(--accent)','text-anchor="end" class="mono"')
-    return svg(s,530,theme,'Onur Gul — Mission Control. i code occasionally.')
+    s='<defs><clipPath id="field"><rect x="640" y="76" width="510" height="352"/></clipPath><linearGradient id="shine"><stop stop-color="var(--fg)"/><stop offset=".45" stop-color="var(--fg)"/><stop offset=".5" stop-color="var(--accent)"/><stop offset=".55" stop-color="var(--fg)"/><stop offset="1" stop-color="var(--fg)"/></linearGradient></defs>'
+    s+="""<style>
+    .tunnel{transform-origin:900px 250px;animation:warp 7s linear infinite}
+    .streak{stroke-dasharray:3 150;animation:travel 6s linear infinite}
+    .sweep{animation:scan 8s ease-in-out infinite}
+    .core{transform-origin:900px 250px;animation:core 14s linear infinite}
+    @keyframes warp{0%{transform:scale(.32);opacity:0}15%{opacity:.65}85%{opacity:.3}100%{transform:scale(1.65);opacity:0}}
+    @keyframes travel{to{stroke-dashoffset:-306}}
+    @keyframes scan{0%,100%{transform:translateX(0);opacity:0}15%,85%{opacity:.5}50%{transform:translateX(1090px);opacity:.2}}
+    @keyframes core{to{transform:rotate(360deg)}}
+    @media(prefers-reduced-motion:reduce){.tunnel,.streak,.sweep,.core{animation:none!important}.tunnel{opacity:.3}}
+    </style>"""
+    s+='<circle cx="900" cy="250" r="280" fill="url(#halo)"/>'
+    s+=t(48,44,'REALONURGUL',14,'var(--accent)','class="mono"')
+    s+='<path d="M48 66H1152M48 434H1152" stroke="var(--line)"/>'
+    s+=t(44,227,'ONUR',152,'var(--fg)','font-weight="900" letter-spacing="-9"')
+    s+=t(48,325,'GUL.',110,'var(--fg)','font-weight="900" letter-spacing="-6"')
+    s+=t(52,381,'i code occasionally.',24,'var(--muted)')
+    s+='<g clip-path="url(#field)">'
+    for i in range(72):
+        a=i*math.pi/36
+        x=900+math.cos(a)*57;y=250+math.sin(a)*57
+        xx=900+math.cos(a)*340;yy=250+math.sin(a)*250
+        s+=f'<path class="streak" d="M{x:.2f} {y:.2f}L{xx:.2f} {yy:.2f}" fill="none" stroke="var(--accent)" stroke-width="{1.5 if i%4==0 else .6}" opacity="{.8 if i%4==0 else .35}" style="animation-delay:-{i*.19:.2f}s;animation-duration:{4+i%5}s"/>'
+    for i in range(9):
+        s+=f'<ellipse class="tunnel" cx="900" cy="250" rx="170" ry="126" fill="none" stroke="var(--accent)" stroke-width=".7" style="animation-delay:-{i*7/9:.3f}s"/>'
+    s+='<circle cx="900" cy="250" r="54" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.5"/><circle cx="900" cy="250" r="64" fill="none" stroke="var(--line)"/>'
+    s+='<g class="core"><circle cx="900" cy="250" r="45" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="36 105"/><path d="M900 221V233M900 267V279M871 250H883M917 250H929" stroke="var(--fg)"/></g></g>'
+    s+='<rect class="sweep" x="50" y="67" width="1" height="366" fill="var(--accent)" opacity=".3"/>'
+    s+=t(48,469,'HELLO, WORLD.',12,extra='class="mono"')
+    s+=t(1152,469,'ALWAYS IN MOTION',12,'var(--accent)','text-anchor="end" class="mono"')
+    return svg(s,495,theme,'Onur Gul. i code occasionally. Animated starfield.')
 
 def sculpture(theme):
     total=CAL['totalContributions']; active=sum(d['contributionCount']>0 for d in DAYS)
@@ -95,8 +110,7 @@ def main():
     (ROOT/'assets').mkdir(exist_ok=True)
     for theme in ('dark','light'):
         (ROOT/'assets'/f'hero-{theme}.svg').write_text(hero(theme))
-    readme=picture('hero','Onur Gul — Mission Control. i code occasionally.')+'\n\n'
-    readme+=f'<p align="center"><a href="{LAB}"><strong>ENTER THE INTERACTIVE LAB</strong></a> · <a href="https://onurgul.ca">PERSONAL SITE</a></p>\n\n'
+    readme=picture('hero','Onur Gul. i code occasionally. Animated starfield.')+'\n\n'
     readme+='![Profile views](https://komarev.com/ghpvc/?username=RealOnurGul&color=ff743d&style=flat)\n'
     (ROOT/'README.md').write_text(readme)
 if __name__=='__main__':main()

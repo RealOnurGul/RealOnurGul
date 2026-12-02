@@ -94,22 +94,9 @@ def picture(asset,alt):
 def main():
     (ROOT/'assets').mkdir(exist_ok=True)
     for theme in ('dark','light'):
-        for name,content in [('hero',hero(theme)),('contributions',sculpture(theme)),('activity',activity(theme))]+[(p[0],project(i,theme)) for i,p in enumerate(PROJECTS)]:
-            (ROOT/'assets'/f'{name}-{theme}.svg').write_text(content)
+        (ROOT/'assets'/f'hero-{theme}.svg').write_text(hero(theme))
     readme=picture('hero','Onur Gul — Mission Control. i code occasionally.')+'\n\n'
-    readme+=f'<p align="center"><a href="{LAB}"><strong>ENTER THE INTERACTIVE LAB</strong></a> · <a href="https://onurgul.ca">PERSONAL SITE</a> · <a href="https://github.com/RealOnurGul?tab=repositories">ALL REPOSITORIES</a></p>\n\n'
-    readme+='I build software, follow interesting problems, and learn by making things. Explore a few experiments below—or enter the lab and pull the universe around.\n\n'
-    for name,title,tag,desc,stack in PROJECTS:
-        r=REPOS[name]
-        readme+=f'<a href="{r["url"]}">\n'+picture(name,title+' — '+desc)+'\n</a>\n\n'
-        readme+=f'**[{name}]({r["url"]})** — {desc}'
-        if r.get('homepageUrl'):readme+=f' [Open demo]({r["homepageUrl"]})'
-        readme+='\n\n'
-    readme+=picture('contributions',f'{CAL["totalContributions"]} contributions in the rolling GitHub calendar. Each radial spoke represents one day; longer spokes mean more activity.')+'\n\n'
-    readme+='The sculpture grows from my GitHub contribution calendar. Every spoke is a day; its length follows the contribution count. Regenerated daily from aggregate profile data.\n\n'
-    readme+=picture('activity','Recent public repository pushes, updated daily.')+'\n\n'
-    readme+='[Browse recent public work](https://github.com/RealOnurGul?tab=repositories&sort=updated)\n\n'
-    readme+='<details>\n<summary>Inside mission control</summary>\n\nThe profile artwork is hand-built, self-contained SVG with native animation, light/dark variants, and reduced-motion support. No embedded scripts. A Python generator turns GitHub calendar data into the orbital sculpture.\n\n- [Rendering engine](scripts/render_profile.py)\n- [Daily data refresh](scripts/refresh_profile.py)\n- [Automation](.github/workflows/refresh-profile.yml)\n\nThe interactive lab is a separate website. README art is visual; the links below each project remain accessible as ordinary text. Profile views count badge requests, including repeats.\n\n</details>\n\n'
+    readme+=f'<p align="center"><a href="{LAB}"><strong>ENTER THE INTERACTIVE LAB</strong></a> · <a href="https://onurgul.ca">PERSONAL SITE</a></p>\n\n'
     readme+='![Profile views](https://komarev.com/ghpvc/?username=RealOnurGul&color=ff743d&style=flat)\n'
     (ROOT/'README.md').write_text(readme)
 if __name__=='__main__':main()

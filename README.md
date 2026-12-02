@@ -1,5 +1,7 @@
 ## hey hey hey
 
+![Profile views](https://komarev.com/ghpvc/?username=RealOnurGul&color=blue&style=flat)
+
 <!--
 **RealOnurGul/RealOnurGul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

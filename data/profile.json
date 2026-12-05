@@ -44,7 +44,7 @@
       },
       "contributionsCollection": {
         "contributionCalendar": {
-          "totalContributions": 2125,
+          "totalContributions": 2136,
           "weeks": [
             {
               "contributionDays": [
@@ -2103,8 +2103,13 @@
                 },
                 {
                   "date": "2026-12-04",
-                  "contributionCount": 25,
+                  "contributionCount": 35,
                   "color": "#40c463"
+                },
+                {
+                  "date": "2026-12-05",
+                  "contributionCount": 1,
+                  "color": "#9be9a8"
                 }
               ]
             }
@@ -2114,20 +2119,6 @@
       "repositories": {
         "nodes": [
           {
-            "name": "RealOnurGul",
-            "description": null,
-            "url": "https://github.com/RealOnurGul/RealOnurGul",
-            "homepageUrl": null,
-            "isFork": false,
-            "isArchived": false,
-            "stargazerCount": 0,
-            "pushedAt": "2026-12-03T10:26:22Z",
-            "primaryLanguage": {
-              "name": "Python",
-              "color": "#3572A5"
-            }
-          },
-          {
             "name": "playground-public",
             "description": "public playground repo for agentic coding tests",
             "url": "https://github.com/RealOnurGul/playground-public",
@@ -2135,10 +2126,24 @@
             "isFork": false,
             "isArchived": false,
             "stargazerCount": 0,
-            "pushedAt": "2026-07-16T02:40:19Z",
+            "pushedAt": "2026-12-05T06:32:00Z",
             "primaryLanguage": {
               "name": "JavaScript",
               "color": "#f1e05a"
+            }
+          },
+          {
+            "name": "RealOnurGul",
+            "description": null,
+            "url": "https://github.com/RealOnurGul/RealOnurGul",
+            "homepageUrl": null,
+            "isFork": false,
+            "isArchived": false,
+            "stargazerCount": 0,
+            "pushedAt": "2026-12-04T17:12:04Z",
+            "primaryLanguage": {
+              "name": "Python",
+              "color": "#3572A5"
             }
           },
           {

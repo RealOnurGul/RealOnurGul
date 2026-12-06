@@ -49,45 +49,6 @@
             {
               "contributionDays": [
                 {
-                  "date": "2025-11-30",
-                  "contributionCount": 0,
-                  "color": "#ebedf0"
-                },
-                {
-                  "date": "2025-12-01",
-                  "contributionCount": 0,
-                  "color": "#ebedf0"
-                },
-                {
-                  "date": "2025-12-02",
-                  "contributionCount": 0,
-                  "color": "#ebedf0"
-                },
-                {
-                  "date": "2025-12-03",
-                  "contributionCount": 0,
-                  "color": "#ebedf0"
-                },
-                {
-                  "date": "2025-12-04",
-                  "contributionCount": 1,
-                  "color": "#9be9a8"
-                },
-                {
-                  "date": "2025-12-05",
-                  "contributionCount": 5,
-                  "color": "#9be9a8"
-                },
-                {
-                  "date": "2025-12-06",
-                  "contributionCount": 1,
-                  "color": "#9be9a8"
-                }
-              ]
-            },
-            {
-              "contributionDays": [
-                {
                   "date": "2025-12-07",
                   "contributionCount": 7,
                   "color": "#9be9a8"
@@ -2112,12 +2073,35 @@
                   "color": "#9be9a8"
                 }
               ]
+            },
+            {
+              "contributionDays": [
+                {
+                  "date": "2026-12-06",
+                  "contributionCount": 0,
+                  "color": "#ebedf0"
+                }
+              ]
             }
           ]
         }
       },
       "repositories": {
         "nodes": [
+          {
+            "name": "RealOnurGul",
+            "description": null,
+            "url": "https://github.com/RealOnurGul/RealOnurGul",
+            "homepageUrl": null,
+            "isFork": false,
+            "isArchived": false,
+            "stargazerCount": 0,
+            "pushedAt": "2026-12-05T17:21:13Z",
+            "primaryLanguage": {
+              "name": "Python",
+              "color": "#3572A5"
+            }
+          },
           {
             "name": "playground-public",
             "description": "public playground repo for agentic coding tests",
@@ -2130,20 +2114,6 @@
             "primaryLanguage": {
               "name": "JavaScript",
               "color": "#f1e05a"
-            }
-          },
-          {
-            "name": "RealOnurGul",
-            "description": null,
-            "url": "https://github.com/RealOnurGul/RealOnurGul",
-            "homepageUrl": null,
-            "isFork": false,
-            "isArchived": false,
-            "stargazerCount": 0,
-            "pushedAt": "2026-12-04T17:12:04Z",
-            "primaryLanguage": {
-              "name": "Python",
-              "color": "#3572A5"
             }
           },
           {

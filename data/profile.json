@@ -44,14 +44,14 @@
       },
       "contributionsCollection": {
         "contributionCalendar": {
-          "totalContributions": 156,
+          "totalContributions": 138,
           "weeks": [
             {
               "contributionDays": [
                 {
                   "date": "2025-12-14",
                   "contributionCount": 5,
-                  "color": "#9be9a8"
+                  "color": "#216e39"
                 },
                 {
                   "date": "2025-12-15",
@@ -76,12 +76,12 @@
                 {
                   "date": "2025-12-19",
                   "contributionCount": 10,
-                  "color": "#40c463"
+                  "color": "#216e39"
                 },
                 {
                   "date": "2025-12-20",
                   "contributionCount": 2,
-                  "color": "#9be9a8"
+                  "color": "#40c463"
                 }
               ]
             },
@@ -115,7 +115,7 @@
                 {
                   "date": "2025-12-26",
                   "contributionCount": 3,
-                  "color": "#9be9a8"
+                  "color": "#40c463"
                 },
                 {
                   "date": "2025-12-27",
@@ -217,12 +217,12 @@
                 {
                   "date": "2026-01-13",
                   "contributionCount": 6,
-                  "color": "#40c463"
+                  "color": "#216e39"
                 },
                 {
                   "date": "2026-01-14",
                   "contributionCount": 6,
-                  "color": "#40c463"
+                  "color": "#216e39"
                 },
                 {
                   "date": "2026-01-15",
@@ -232,7 +232,7 @@
                 {
                   "date": "2026-01-16",
                   "contributionCount": 6,
-                  "color": "#40c463"
+                  "color": "#216e39"
                 },
                 {
                   "date": "2026-01-17",
@@ -256,7 +256,7 @@
                 {
                   "date": "2026-01-20",
                   "contributionCount": 3,
-                  "color": "#9be9a8"
+                  "color": "#40c463"
                 },
                 {
                   "date": "2026-01-21",
@@ -295,7 +295,7 @@
                 {
                   "date": "2026-01-27",
                   "contributionCount": 3,
-                  "color": "#9be9a8"
+                  "color": "#40c463"
                 },
                 {
                   "date": "2026-01-28",
@@ -344,17 +344,17 @@
                 {
                   "date": "2026-02-05",
                   "contributionCount": 3,
-                  "color": "#9be9a8"
+                  "color": "#40c463"
                 },
                 {
                   "date": "2026-02-06",
                   "contributionCount": 15,
-                  "color": "#30a14e"
+                  "color": "#216e39"
                 },
                 {
                   "date": "2026-02-07",
                   "contributionCount": 4,
-                  "color": "#9be9a8"
+                  "color": "#30a14e"
                 }
               ]
             },
@@ -363,12 +363,12 @@
                 {
                   "date": "2026-02-08",
                   "contributionCount": 4,
-                  "color": "#9be9a8"
+                  "color": "#30a14e"
                 },
                 {
                   "date": "2026-02-09",
                   "contributionCount": 4,
-                  "color": "#9be9a8"
+                  "color": "#30a14e"
                 },
                 {
                   "date": "2026-02-10",
@@ -714,7 +714,7 @@
                 {
                   "date": "2026-04-12",
                   "contributionCount": 2,
-                  "color": "#9be9a8"
+                  "color": "#40c463"
                 },
                 {
                   "date": "2026-04-13",
@@ -1134,7 +1134,7 @@
                 {
                   "date": "2026-06-27",
                   "contributionCount": 2,
-                  "color": "#9be9a8"
+                  "color": "#40c463"
                 }
               ]
             },
@@ -1143,7 +1143,7 @@
                 {
                   "date": "2026-06-28",
                   "contributionCount": 5,
-                  "color": "#9be9a8"
+                  "color": "#216e39"
                 },
                 {
                   "date": "2026-06-29",
@@ -1182,12 +1182,12 @@
                 {
                   "date": "2026-07-05",
                   "contributionCount": 5,
-                  "color": "#9be9a8"
+                  "color": "#216e39"
                 },
                 {
                   "date": "2026-07-06",
                   "contributionCount": 6,
-                  "color": "#40c463"
+                  "color": "#216e39"
                 },
                 {
                   "date": "2026-07-07",
@@ -1236,7 +1236,7 @@
                 {
                   "date": "2026-07-15",
                   "contributionCount": 3,
-                  "color": "#9be9a8"
+                  "color": "#40c463"
                 },
                 {
                   "date": "2026-07-16",
@@ -2011,7 +2011,7 @@
                 {
                   "date": "2026-12-01",
                   "contributionCount": 4,
-                  "color": "#9be9a8"
+                  "color": "#30a14e"
                 },
                 {
                   "date": "2026-12-02",
@@ -2080,6 +2080,16 @@
                   "date": "2026-12-13",
                   "contributionCount": 0,
                   "color": "#ebedf0"
+                },
+                {
+                  "date": "2026-12-14",
+                  "contributionCount": 0,
+                  "color": "#ebedf0"
+                },
+                {
+                  "date": "2026-12-15",
+                  "contributionCount": 1,
+                  "color": "#9be9a8"
                 }
               ]
             }
@@ -2096,7 +2106,7 @@
             "isFork": false,
             "isArchived": false,
             "stargazerCount": 0,
-            "pushedAt": "2026-12-13T00:19:45Z",
+            "pushedAt": "2026-12-13T23:57:26Z",
             "primaryLanguage": {
               "name": "Python",
               "color": "#3572A5"
@@ -2111,6 +2121,20 @@
             "isArchived": false,
             "stargazerCount": 0,
             "pushedAt": "2026-12-06T21:39:14Z",
+            "primaryLanguage": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          },
+          {
+            "name": "pi-autoresearch",
+            "description": "Autonomous experiment loop extension for pi",
+            "url": "https://github.com/RealOnurGul/pi-autoresearch",
+            "homepageUrl": null,
+            "isFork": true,
+            "isArchived": false,
+            "stargazerCount": 0,
+            "pushedAt": "2026-12-04T11:04:56Z",
             "primaryLanguage": {
               "name": "JavaScript",
               "color": "#f1e05a"

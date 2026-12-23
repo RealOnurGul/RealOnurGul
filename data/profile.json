@@ -44,7 +44,7 @@
       },
       "contributionsCollection": {
         "contributionCalendar": {
-          "totalContributions": 119,
+          "totalContributions": 131,
           "weeks": [
             {
               "contributionDays": [
@@ -2088,8 +2088,13 @@
                 },
                 {
                   "date": "2026-12-22",
-                  "contributionCount": 0,
-                  "color": "#ebedf0"
+                  "contributionCount": 4,
+                  "color": "#30a14e"
+                },
+                {
+                  "date": "2026-12-23",
+                  "contributionCount": 8,
+                  "color": "#216e39"
                 }
               ]
             }
@@ -2099,6 +2104,34 @@
       "repositories": {
         "nodes": [
           {
+            "name": "rideshare-uni",
+            "description": "ridesharing for university students",
+            "url": "https://github.com/RealOnurGul/rideshare-uni",
+            "homepageUrl": "https://rideshare-uni.vercel.app",
+            "isFork": false,
+            "isArchived": false,
+            "stargazerCount": 1,
+            "pushedAt": "2026-12-23T09:10:12Z",
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          {
+            "name": "dodecordle",
+            "description": "wordle with 12 words",
+            "url": "https://github.com/RealOnurGul/dodecordle",
+            "homepageUrl": "https://dodecordle.vercel.app",
+            "isFork": false,
+            "isArchived": false,
+            "stargazerCount": 0,
+            "pushedAt": "2026-12-23T09:10:07Z",
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          {
             "name": "RealOnurGul",
             "description": null,
             "url": "https://github.com/RealOnurGul/RealOnurGul",
@@ -2106,7 +2139,7 @@
             "isFork": false,
             "isArchived": false,
             "stargazerCount": 0,
-            "pushedAt": "2026-12-21T18:00:14Z",
+            "pushedAt": "2026-12-22T15:59:35Z",
             "primaryLanguage": {
               "name": "Python",
               "color": "#3572A5"
@@ -2177,34 +2210,6 @@
             "isArchived": false,
             "stargazerCount": 0,
             "pushedAt": "2026-02-12T03:40:51Z",
-            "primaryLanguage": {
-              "name": "TypeScript",
-              "color": "#3178c6"
-            }
-          },
-          {
-            "name": "dodecordle",
-            "description": "wordle with 12 words",
-            "url": "https://github.com/RealOnurGul/dodecordle",
-            "homepageUrl": "https://dodecordle.vercel.app",
-            "isFork": false,
-            "isArchived": false,
-            "stargazerCount": 0,
-            "pushedAt": "2026-02-09T04:24:16Z",
-            "primaryLanguage": {
-              "name": "TypeScript",
-              "color": "#3178c6"
-            }
-          },
-          {
-            "name": "rideshare-uni",
-            "description": "ridesharing for university students",
-            "url": "https://github.com/RealOnurGul/rideshare-uni",
-            "homepageUrl": "https://rideshare-uni.vercel.app",
-            "isFork": false,
-            "isArchived": false,
-            "stargazerCount": 1,
-            "pushedAt": "2025-12-17T01:08:14Z",
             "primaryLanguage": {
               "name": "TypeScript",
               "color": "#3178c6"
